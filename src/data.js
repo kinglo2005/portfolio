@@ -4,12 +4,13 @@
 export const profile = {
   name: 'Saswat Kumar Adibhatia',
   roles: ['backend APIs', 'network automation tools', 'tests that catch bugs early'],
-  kicker: 'Software engineering · API development · Software testing',
-  lead: 'Final-year CSE student at SRM and QA intern at WhatBytes. I build software and then test it the way a QA engineer would.',
+  kicker: 'Software engineering · API development · Network automation',
+  lead: 'Final-year CSE student at SRM and QA intern at WhatBytes. I build software and test it thoroughly.',
   email: 'saaswatkumaradibhatia@gmail.com',
-  phone: '+91 91002 09533', // use '' to hide your phone number
+  phone: '', // left empty so no number is shown
   linkedin: 'https://linkedin.com/in/saswat-kumar-adibhatia-425854457',
   github: 'https://github.com/kinglo2005',
+  resume: '', // put resume.pdf in a folder called public, then set this to './resume.pdf'
 }
 
 export const about = {
@@ -23,7 +24,7 @@ export const about = {
     ['college', 'SRM, Kattankulathur'],
     ['cgpa', '8.12 / 10'],
     ['graduating', '2027'],
-    ['looking for', 'Software engineer, API developer or QA roles'],
+    ['looking for', 'Software engineer or API developer roles'],
   ],
   offers: [
     ['APIs that are easy to test', 'FastAPI services with clear routes, a real database behind them and pytest coverage from the start.'],
@@ -52,7 +53,7 @@ export const projects = [
     ],
     tags: ['Python', 'FastAPI', 'PostgreSQL', 'SQLAlchemy', 'Docker', 'Postman', 'JavaScript'],
     demo: 'https://intent-network-controller.vercel.app/',
-    link:'https://github.com/kinglo2005', // replace with this project's own repo link
+    link: 'https://github.com/kinglo2005/Intent-Based-Network-Controller',
   },
   {
     title: 'Network Intrusion Detection and Traffic Analyzer',
@@ -66,7 +67,7 @@ export const projects = [
       ['Testing', '22 pytest tests across detection, capture and the API'],
     ],
     tags: ['Python', 'FastAPI', 'Scapy', 'SQLite', 'Chart.js'],
-    link: 'https://github.com/kinglo2005', // replace with this project's own repo link
+    link: 'https://github.com/kinglo2005/network-intrusion-analyzer',
   },
 ]
 

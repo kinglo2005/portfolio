@@ -125,7 +125,7 @@ export default function App() {
 
         <Section id="contact" label={label('contact')} title="Let's talk">
           <p className="mb-6 max-w-xl text-muted">
-            I'm looking for software engineering, API development and QA roles starting 2027. Email is the fastest way to reach me.
+            I'm looking for software engineering and API development roles starting 2027. Email is the fastest way to reach me.
           </p>
           <div className="mb-6 flex flex-wrap gap-3">
             <a href={`mailto:${profile.email}`} className="rounded-md bg-accent px-5 py-3 font-medium text-on-accent">
@@ -134,6 +134,11 @@ export default function App() {
             <button onClick={() => copy(profile.email)} className="rounded-md border border-ink px-5 py-3 font-medium">
               <span aria-live="polite">{copied ? 'Copied!' : 'Copy email'}</span>
             </button>
+            {profile.resume && (
+              <a href={profile.resume} target="_blank" rel="noreferrer" className="rounded-md border border-ink px-5 py-3 font-medium">
+                Resume
+              </a>
+            )}
           </div>
           <ul className="space-y-2 break-all">
             <li>{profile.email}</li>
